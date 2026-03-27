@@ -1,0 +1,29 @@
+{
+	"name": "tui-nl-playwright",
+	"version": "1.0.0",
+	"description": "Playwright automation for TUI.nl holiday booking journey",
+	"license": "MIT",
+	"engines": {
+		"node": ">=18.0.0"
+	},
+	"scripts": {
+		"test": "npx playwright test",
+		"test:headed": "npx playwright test --headed",
+		"test:debug": "npx playwright test --debug",
+		"test:ui": "npx playwright test --ui",
+		"report": "npx playwright show-report",
+		"lint": "eslint .",
+		"lint:fix": "eslint . --fix",
+		"format": "prettier --write .",
+		"format:check": "prettier --check ."
+	},
+	"devDependencies": {
+		"@eslint/js": "^9.0.0",
+		"@playwright/test": "^1.51.0",
+		"eslint": "^9.0.0",
+		"eslint-config-prettier": "^10.0.0",
+		"prettier": "^3.0.0",
+		"typescript": "^5.7.0",
+		"typescript-eslint": "^8.0.0"
+	}
+}
